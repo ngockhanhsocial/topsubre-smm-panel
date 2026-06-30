@@ -1,0 +1,4 @@
+
+ALTER TABLE public.profiles 
+ADD COLUMN IF NOT EXISTS avatar_url text DEFAULT NULL,
+ADD COLUMN IF NOT EXISTS facebook_url text DEFAULT NULL;

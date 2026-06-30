@@ -1,0 +1,1 @@
+DELETE FROM menu_config WHERE menu_key = 'mass-order';

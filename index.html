@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovable App</title>
+    <meta name="description" content="social marketing">
+    <meta name="author" content="Lovable" />
+    <script>
+      if (!location.hostname.includes('lovableproject.com')) {
+        var manifest = document.createElement('link');
+        manifest.rel = 'manifest';
+        manifest.href = '/manifest.json';
+        document.head.appendChild(manifest);
+      }
+    </script>
+    <meta name="theme-color" content="#3b82f6" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/910b9d21-805f-4e5c-978e-572a30bee552/id-preview-a66a1876--639649d0-ac83-4de7-9d45-f1d35e8ae628.lovable.app-1771159699901.png">
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/910b9d21-805f-4e5c-978e-572a30bee552/id-preview-a66a1876--639649d0-ac83-4de7-9d45-f1d35e8ae628.lovable.app-1771159699901.png">
+
+    <meta property="og:title" content="Lovable App">
+    <meta name="twitter:title" content="Lovable App">
+    <meta property="og:description" content="social marketing">
+    <meta name="twitter:description" content="social marketing">
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (regs) {
+          regs.forEach(function(r) { r.unregister(); });
+        }).catch(function () {});
+      }
+      if ('caches' in window) {
+        caches.keys().then(function(keys) {
+          keys.forEach(function(k) { caches.delete(k); });
+        }).catch(function () {});
+      }
+
+      window.addEventListener('error', function(e) {
+        if (e && e.target && e.target !== window) return;
+        setTimeout(function() {
+          var root = document.getElementById('root');
+          if (root && root.children.length === 0) {
+            root.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;min-height:100vh;font-family:system-ui,sans-serif;padding:24px;background:#f8f9fa">' +
+              '<div style="text-align:center;max-width:400px">' +
+              '<div style="font-size:48px;margin-bottom:16px">⚠️</div>' +
+              '<h1 style="font-size:18px;font-weight:700;margin-bottom:8px;color:#1a1a1a">Ứng dụng đang được cập nhật</h1>' +
+              '<p style="font-size:14px;color:#666;margin-bottom:20px">Vui lòng tải lại trang để sử dụng phiên bản mới nhất.</p>' +
+              '<button onclick="location.reload()" style="background:#3b82f6;color:#fff;border:none;padding:10px 24px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer">Tải lại trang</button>' +
+              '</div></div>';
+          }
+        }, 2000);
+      });
+    </script>
+  </body>
+</html>

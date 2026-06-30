@@ -1,0 +1,52 @@
+project_id = "ogetviktwffkwynxuqeo"
+
+[functions.hacklike-proxy]
+verify_jwt = false
+
+[functions.api-v2]
+verify_jwt = false
+
+[functions.sepay-webhook]
+verify_jwt = false
+
+[functions.provider-sync]
+verify_jwt = false
+
+[functions.telegram-bot]
+verify_jwt = false
+
+[functions.admin-users]
+verify_jwt = false
+
+[functions.auto-sync]
+verify_jwt = false
+
+[functions.order-status-sync]
+verify_jwt = false
+
+[functions.two-factor-auth]
+verify_jwt = false
+
+[functions.redeem-gift-code]
+verify_jwt = false
+
+[functions.generate-comments]
+verify_jwt = false
+
+[functions.process-scheduled-orders]
+verify_jwt = false
+
+[functions.generate-landing-content]
+verify_jwt = false
+
+[functions.reseller-api]
+verify_jwt = false
+
+[functions.child-panel-auth]
+verify_jwt = false
+
+[functions.child-panel-admin]
+verify_jwt = false
+
+[functions.ai-support-chat]
+verify_jwt = false

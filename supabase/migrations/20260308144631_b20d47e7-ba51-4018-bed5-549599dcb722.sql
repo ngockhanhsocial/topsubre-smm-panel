@@ -1,0 +1,1 @@
+UPDATE menu_config SET sort_order = 8, menu_group = 'extra' WHERE menu_key = 'statistics';

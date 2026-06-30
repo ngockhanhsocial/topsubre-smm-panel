@@ -1,0 +1,1 @@
+ALTER TABLE public.services ADD COLUMN IF NOT EXISTS enable_reactions boolean NOT NULL DEFAULT false;

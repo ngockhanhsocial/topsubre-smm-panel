@@ -1,0 +1,1 @@
+ALTER TABLE public.platforms ADD COLUMN IF NOT EXISTS auto_getlink boolean NOT NULL DEFAULT false;

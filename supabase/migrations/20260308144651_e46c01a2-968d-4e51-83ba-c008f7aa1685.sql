@@ -1,0 +1,1 @@
+UPDATE menu_config SET icon = '📊' WHERE menu_key = 'statistics';
